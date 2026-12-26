@@ -1,4 +1,4 @@
 # Notes
 
-* one
-* two
+- one
+- two
