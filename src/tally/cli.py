@@ -19,5 +19,5 @@ def build_parser():
 def main(argv=None):
     """Run the chosen stage and return 0."""
     arguments = build_parser().parse_args(argv)
-    count_lines(arguments.inputs, arguments.outputs)
+    count_lines(arguments.inputs,arguments.outputs)
     return 0
